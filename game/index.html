@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starlight Salvage</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #050914; }
+  #game { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
+  #status { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  #startBtn {
+    position: absolute; left: 50%; top: 78%; transform: translate(-50%, -50%);
+    display: none; padding: 14px 44px; font: 700 18px system-ui, sans-serif;
+    color: #050914; background: #ffd166; border: none; border-radius: 12px;
+    cursor: pointer; box-shadow: 0 4px 24px rgba(255, 209, 102, 0.45);
+  }
+  #startBtn:hover { background: #ffdb85; }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="status" aria-live="polite"></div>
+<button id="startBtn" type="button">Start mission</button>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
